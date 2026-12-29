@@ -451,7 +451,7 @@
       "slug": "the-choice-uiux-design-and-website",
       "client": "The Choice",
       "industry": "Restaurant and bakery",
-      "summary": "UI/UX Design, Visual Identity and website",
+      "summary": "UI/UX Design, Website and Visual Identity",
       "description": {
         "paragraph1": "The Choice's design implements a solid visual hierarchy based on a 1.2 scale typography system that improves legibility by applying the Law of Continuity in reading. The navigation flow is optimized to reduce the user's cognitive load when identifying the action they wish to perform.",
         "paragraph2": "The reservation flow was created following Hick's Law, fragmenting a complex process into sequential steps (Selection, Details, Payment and Success), being this the priority user flow.",
@@ -526,7 +526,7 @@
       "slug": "grupo-atproy-brand-refresh-and-website",
       "client": "Grupo ATProy",
       "industry": "Electrical engineering and telecommunications",
-      "summary": "Brand Refresh and website development",
+      "summary": "Brand Refresh and Website development",
       "description": {
         "paragraph1": "With more than two decades of experience in the electrical engineering and telecommunications sector, Grupo ATProy undertakes large-scale projects throughout Central America.",
         "paragraph2": "Faced with the need for their Visual Identity to reflect their quality and standards of excellence, their brand was refined and consistency was established, accompanied by the creation of the Website with Astro to facilitate information about their services and projects carried out throughout their history, being a vital contact medium to increase their reach and market positioning."
@@ -561,7 +561,7 @@
       "slug": "icpsj-branding",
       "client": "La Presencia del Señor Jesús",
       "industry": "Evangelical Church",
-      "summary": "Branding, website and Marketing",
+      "summary": "Branding, Website and Marketing",
       "description": {
         "paragraph1": "The brand was developed from scratch for the establishment of his church and community, creating a coherent visual system that reflected its essence in its main communication channels.",
         "paragraph2": "A website (blog) was developed in English and Spanish with Astro, designed to centralize key information about the church, serve as a scheduling tool, offer details about services, and provide access to relevant Bible studies."

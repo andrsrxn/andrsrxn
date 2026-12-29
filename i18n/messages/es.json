@@ -491,7 +491,7 @@
       "slug": "the-choice-uiux-design-y-sitio-web",
       "client": "The Choice",
       "industry": "Restaurante y panadería",
-      "summary": "Diseño UI/UX, Identidad visual y sitio web",
+      "summary": "Diseño UI/UX, Sitio Web e Identidad visual",
       "description": {
         "paragraph1": "El diseño de The Choice implementa una jerarquía visual sólida fundamentada en un sistema de tipografía con escala 1.2 que mejora la legibilidad al aplicar la Ley de Continuidad en la lectura. El flujo de navegación está optimizado para reducir la carga cognitiva del usuario al identificar la acción que desee realizar.",
         "paragraph2": "El flujo de reservaciones se ha creado siguiendo la Ley de Hick, fragmentando un proceso complejo en pasos secuenciales (Selección, Detalles, Pago y Éxito), siendo este el flujo prioritario de los usuarios.",
@@ -534,7 +534,7 @@
       "slug": "grupo-atproy-actualizacion-de-marca",
       "client": "Grupo ATProy",
       "industry": "Ingeniería eléctrica y telecomunicaciones",
-      "summary": "Actualización de Marca y sitio web",
+      "summary": "Actualización de Marca y Sitio Web",
       "description": {
         "paragraph1": "Con una trayectoria de más de dos décadas en el sector de Ingeniería eléctrica y Telecomunicaciones, Grupo ATProy realiza proyectos de gran magnitud a lo largo de Centroamérica.",
         "paragraph2": "Ante la necesidad de que su Identidad Visual reflejara la calidad y estándares de excelencia, se refinó y estableció consistencia en su marca acompañado de la creación del sitio web con Astro para facilitar la información de sus servicios y proyectos realizados a lo largo de su historia, siendo un medio de contacto vital para aumentar su alcance y posicionamiento en el mercado."
@@ -569,7 +569,7 @@
       "slug": "icpsj-branding",
       "client": "La Presencia del Señor Jesús",
       "industry": "Iglesia evangélica",
-      "summary": "Branding, sitio web y Marketing",
+      "summary": "Branding, Sitio Web y Marketing",
       "description": {
         "paragraph1": "Se desarrolló desde cero la marca para el establecimiento de su iglesia y comunidad, creando un sistema visual coherente que reflejara su esencia en sus principales canales de comunicación.",
         "paragraph2": "Se desarrolló un sitio web (blog) en inglés y español con Astro, diseñado para centralizar la información clave de la iglesia, ser una herramienta de calendarización, ofrecer detalles sobre los servicios y acceso a estudios bíblicos relevantes."

@@ -34,8 +34,8 @@ export const IcpsjContent = () => {
             className='text-foreground inline-flex shrink-0 items-center gap-2 text-base leading-none font-medium underline decoration-1 underline-offset-2'
             target='_blank'
             rel='noopener noreferrer'
-            href='https://icpsj.vercel.app'>
-            https://icpsj.vercel.app
+            href='https://icpsj.org'>
+            https://icpsj.org
             <IconExternalLink className='size-4' />
           </Link>
           <Link

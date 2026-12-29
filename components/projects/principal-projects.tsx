@@ -119,17 +119,6 @@ export const PrincipalProjects = async () => {
 
           content={<IconsContent />}
         />
-        <PrincipalProjectCard
-          type={PROJECTS.ZENTRO.TYPE}
-          slug={t('zentro.slug')}
-          client={t('zentro.client')}
-          industry={t('zentro.industry')}
-          summary={t('zentro.summary')}
-          bannerUrl={PROJECTS.ZENTRO.IMAGES.BANNER.URL}
-          bannerSmallUrl={PROJECTS.ZENTRO.IMAGES.BANNER_SMALL.URL}
-          bannerAlt={t('zentro.images.bannerSmall')}
-          content={<ZentroContent />}
-        />
 
         <PrincipalProjectCard
           type={PROJECTS.THE_CHOICE_UIUX_DESIGN_WEBSITE.TYPE}
@@ -143,30 +132,6 @@ export const PrincipalProjects = async () => {
           content={<TheChoiceContent />}
         />
 
-        <PrincipalProjectCard
-          type={PROJECTS.VIVET_REBRANDING.TYPE}
-          slug={t('vivet.slug')}
-          client={t('vivet.client')}
-          industry={t('vivet.industry')}
-          summary={t('vivet.summary')}
-          bannerUrl={PROJECTS.VIVET_REBRANDING.IMAGES.BANNER.URL}
-          bannerSmallUrl={PROJECTS.VIVET_REBRANDING.IMAGES.BANNER_SMALL.URL}
-          bannerAlt={t('vivet.images.bannerSmall')}
-          videoComponent={<VIVETVideo />}
-          content={<VIVETContent />}
-        />
-
-        <PrincipalProjectCard
-          type={PROJECTS.ATPROY_BRAND_REFRESH.TYPE}
-          slug={t('atproy.slug')}
-          client={t('atproy.client')}
-          industry={t('atproy.industry')}
-          summary={t('atproy.summary')}
-          bannerUrl={PROJECTS.ATPROY_BRAND_REFRESH.IMAGES.BANNER.URL}
-          bannerSmallUrl={PROJECTS.ATPROY_BRAND_REFRESH.IMAGES.BANNER_SMALL.URL}
-          bannerAlt={t('atproy.images.bannerSmall')}
-          content={<AtproyContent />}
-        />
         <PrincipalProjectCard
           type={PROJECTS.ICPSJ_BRANDING.TYPE}
           slug={t('icpsj.slug')}
@@ -190,6 +155,44 @@ export const PrincipalProjects = async () => {
           }
           content={<IcpsjContent />}
         />
+
+        <PrincipalProjectCard
+          type={PROJECTS.VIVET_REBRANDING.TYPE}
+          slug={t('vivet.slug')}
+          client={t('vivet.client')}
+          industry={t('vivet.industry')}
+          summary={t('vivet.summary')}
+          bannerUrl={PROJECTS.VIVET_REBRANDING.IMAGES.BANNER.URL}
+          bannerSmallUrl={PROJECTS.VIVET_REBRANDING.IMAGES.BANNER_SMALL.URL}
+          bannerAlt={t('vivet.images.bannerSmall')}
+          videoComponent={<VIVETVideo />}
+          content={<VIVETContent />}
+        />
+
+        <PrincipalProjectCard
+          type={PROJECTS.ZENTRO.TYPE}
+          slug={t('zentro.slug')}
+          client={t('zentro.client')}
+          industry={t('zentro.industry')}
+          summary={t('zentro.summary')}
+          bannerUrl={PROJECTS.ZENTRO.IMAGES.BANNER.URL}
+          bannerSmallUrl={PROJECTS.ZENTRO.IMAGES.BANNER_SMALL.URL}
+          bannerAlt={t('zentro.images.bannerSmall')}
+          content={<ZentroContent />}
+        />
+
+        <PrincipalProjectCard
+          type={PROJECTS.ATPROY_BRAND_REFRESH.TYPE}
+          slug={t('atproy.slug')}
+          client={t('atproy.client')}
+          industry={t('atproy.industry')}
+          summary={t('atproy.summary')}
+          bannerUrl={PROJECTS.ATPROY_BRAND_REFRESH.IMAGES.BANNER.URL}
+          bannerSmallUrl={PROJECTS.ATPROY_BRAND_REFRESH.IMAGES.BANNER_SMALL.URL}
+          bannerAlt={t('atproy.images.bannerSmall')}
+          content={<AtproyContent />}
+        />
+
         <PrincipalProjectCard
           type={PROJECTS.BONZER_BRANDING.TYPE}
           slug={t('bonzer.slug')}
